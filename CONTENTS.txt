@@ -1,0 +1,14 @@
+MACHINE LEARNING PRACTICALS 1–10
+
+01. NumPy Arrays and Operations
+02. Regression Techniques
+03. Linear Regression
+04. Logistic Regression
+05. Decision Tree Classification
+06. K-Nearest Neighbors
+07. K-Means Clustering
+08. Hierarchical Clustering
+09. Principal Component Analysis
+10. Association Rule Learning
+
+Every practical folder includes Journal.md and main.py.
